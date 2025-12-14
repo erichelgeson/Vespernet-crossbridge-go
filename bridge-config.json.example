@@ -1,0 +1,14 @@
+{
+    "username": "",
+    "password": "",
+    "server_host": "5.75.159.139",
+    "server_port": 6060,
+    "device": "",
+    "baud_rate": 115200,
+    "connect_speed": 33600,
+    "emulate_modem": true,
+    "inactivity_timeout": 300,
+    "connection_retries": 3,
+    "debug": false,
+    "log_file": "crossbridge.log"
+}
